@@ -2,7 +2,7 @@
   <img src="./assets/mc-transformer-fr.svg" width="100%" alt="MC TRANSFORMEUR">
 </p>
 
-<p align="center"><a href="./README_cybertronian.md" title="Cybertronian"><img src="./assets/tabs/lang-cyber.svg" width="11%" alt="Cybertronian"></a><a href="./README.md" title="English"><img src="./assets/tabs/lang-en.svg" width="11%" alt="English"></a><a href="./README_zh.md" title="简体中文"><img src="./assets/tabs/lang-zh.svg" width="11%" alt="简体中文"></a><a href="./README_zh-TW.md" title="繁體中文"><img src="./assets/tabs/lang-zh-TW.svg" width="11%" alt="繁體中文"></a><a href="./README_ja.md" title="日本語"><img src="./assets/tabs/lang-ja.svg" width="11%" alt="日本語"></a><a href="./README_ko.md" title="한국어"><img src="./assets/tabs/lang-ko.svg" width="11%" alt="한국어"></a><a href="./README_fr.md" title="Français"><img src="./assets/tabs/lang-fr-active.svg" width="11%" alt="Français"></a><a href="./README_de.md" title="Deutsch"><img src="./assets/tabs/lang-de.svg" width="11%" alt="Deutsch"></a><a href="./README_ru.md" title="Русский"><img src="./assets/tabs/lang-ru.svg" width="11%" alt="Русский"></a></p>
+<p align="center"><a href="./README.md" title="Cybertronian"><img src="./assets/tabs/lang-cyber.svg" width="11%" alt="Cybertronian"></a><a href="./README_en.md" title="English"><img src="./assets/tabs/lang-en.svg" width="11%" alt="English"></a><a href="./README_zh.md" title="简体中文"><img src="./assets/tabs/lang-zh.svg" width="11%" alt="简体中文"></a><a href="./README_zh-TW.md" title="繁體中文"><img src="./assets/tabs/lang-zh-TW.svg" width="11%" alt="繁體中文"></a><a href="./README_ja.md" title="日本語"><img src="./assets/tabs/lang-ja.svg" width="11%" alt="日本語"></a><a href="./README_ko.md" title="한국어"><img src="./assets/tabs/lang-ko.svg" width="11%" alt="한국어"></a><a href="./README_fr.md" title="Français"><img src="./assets/tabs/lang-fr-active.svg" width="11%" alt="Français"></a><a href="./README_de.md" title="Deutsch"><img src="./assets/tabs/lang-de.svg" width="11%" alt="Deutsch"></a><a href="./README_ru.md" title="Русский"><img src="./assets/tabs/lang-ru.svg" width="11%" alt="Русский"></a></p>
 <p align="center">
   <a href="./LICENSE"><img src="./assets/build-fr.svg" width="556" alt="Minecraft · 26.3 · Chargeur · Fabric · Version · Alpha 7.5 · Tous droits réservés"></a>
 </p>
@@ -48,7 +48,7 @@ Ouvrez **Options → MC Transformer** pour prévisualiser la transformation, act
 
 ## Installation
 
-Ce dépôt contient le guide de jeu et permet de signaler des problèmes. Il ne contient ni le fichier JAR du mod ni son code source. Le bouton **Download ZIP** télécharge uniquement les documents et les médias.
+Téléchargez le fichier JAR dans la section **Assets** de la [version Alpha 7.5](https://github.com/VCplus-512/MC-Transformer/releases/tag/v1.0.0-alpha.7.5). L’archive ZIP contient uniquement le guide et les médias.
 
 | Composant | Version du guide |
 | --- | --- |
