@@ -7,7 +7,7 @@
   <a href="./LICENSE"><img src="./assets/build.svg" width="556" alt="Minecraft 26.3 · Fabric · Alpha 7.5 · All rights reserved"></a>
 </p>
 
-<p align="center"><a href="#first-morph">First morph</a> &nbsp; · &nbsp; <a href="#controls">Controls</a> &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#field-notes">Field notes</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">Issues</a></p>
+<p align="center"><a href="#first-morph">First morph</a> &nbsp; · &nbsp; <a href="#controls">Controls</a> &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#field-notes">Field notes</a> &nbsp; · &nbsp; <a href="./CHANGELOG.md">Changelog</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">Issues</a></p>
 
 **MC Transformer** is a mechanical morphing mod for Minecraft Java Edition. Scan a mob or block with the Morph Gear, then watch your own model split along its seams. Rigid panels fold inward while a second set swings out and locks into your new shape.
 

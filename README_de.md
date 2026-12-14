@@ -7,7 +7,7 @@
   <a href="./LICENSE"><img src="./assets/build-de.svg" width="556" alt="Minecraft · 26.3 · Loader · Fabric · Version · Alpha 7.5 · Alle Rechte vorbehalten"></a>
 </p>
 
-<p align="center"><a href="#erste-verwandlung">Erste Verwandlung</a> &nbsp; · &nbsp; <a href="#steuerung">Steuerung</a> &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#spieltipps">Spieltipps</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">Fehler melden</a></p>
+<p align="center"><a href="#erste-verwandlung">Erste Verwandlung</a> &nbsp; · &nbsp; <a href="#steuerung">Steuerung</a> &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#spieltipps">Spieltipps</a> &nbsp; · &nbsp; <a href="./CHANGELOG.md">Änderungen</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">Fehler melden</a></p>
 
 **MC Transformer** ist eine Fabric-Mod für die Minecraft Java Edition, mit der du dich mechanisch verwandeln kannst. Scanne mit dem **Morph Gear** eine Kreatur oder einen Block. Die Platten deiner Hülle öffnen sich entlang der Fugen und klappen nach innen. Ein zweiter Satz Platten schwenkt nach außen und setzt sich zu deiner neuen Gestalt zusammen.
 

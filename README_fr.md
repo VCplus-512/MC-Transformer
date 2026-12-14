@@ -7,7 +7,7 @@
   <a href="./LICENSE"><img src="./assets/build-fr.svg" width="556" alt="Minecraft · 26.3 · Chargeur · Fabric · Version · Alpha 7.5 · Tous droits réservés"></a>
 </p>
 
-<p align="center"><a href="#première-transformation">Première transformation</a> &nbsp; · &nbsp; <a href="#commandes">Commandes</a> &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#conseils">Conseils</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">Signaler un problème</a></p>
+<p align="center"><a href="#première-transformation">Première transformation</a> &nbsp; · &nbsp; <a href="#commandes">Commandes</a> &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#conseils">Conseils</a> &nbsp; · &nbsp; <a href="./CHANGELOG.md">Nouveautés</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">Signaler un problème</a></p>
 
 **MC Transformer** est un mod de métamorphose mécanique pour Minecraft Java Edition. Scannez une créature ou un bloc avec le **Morph Gear**. Les plaques de votre enveloppe s’écartent le long des jointures et se replient vers l’intérieur. Une seconde série de plaques se déploie et s’emboîte pour former votre nouvelle silhouette.
 

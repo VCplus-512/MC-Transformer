@@ -7,7 +7,7 @@
   <a href="./LICENSE"><img src="./assets/build-zh-TW.svg" width="556" alt="Minecraft · 26.3 · 載入器 · Fabric · 版本 · 預覽版 7.5 · 保留所有權利"></a>
 </p>
 
-<p align="center"><a href="#第一次變形">第一次變形</a> &nbsp; · &nbsp; <a href="#按鍵操作">按鍵操作</a> &nbsp; · &nbsp; <a href="#安裝方式">安裝方式</a> &nbsp; · &nbsp; <a href="#玩法提示">玩法提示</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">回報問題</a></p>
+<p align="center"><a href="#第一次變形">第一次變形</a> &nbsp; · &nbsp; <a href="#按鍵操作">按鍵操作</a> &nbsp; · &nbsp; <a href="#安裝方式">安裝方式</a> &nbsp; · &nbsp; <a href="#玩法提示">玩法提示</a> &nbsp; · &nbsp; <a href="./CHANGELOG.md">更新日誌</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">回報問題</a></p>
 
 **MC Transformer** 是一款 Minecraft Java 版的機械變形模組。裝備變形齒輪（Morph Gear）並掃描生物或方塊後，你身上的外殼會沿著接縫打開。原本的板件向內摺疊，另一組板件從內側翻出，拼成新的外形。
 

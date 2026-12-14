@@ -7,7 +7,7 @@
   <a href="./LICENSE"><img src="./assets/build-ja.svg" width="556" alt="Minecraft · 26.3 · ローダー · Fabric · バージョン · α 7.5 · 無断転載禁止"></a>
 </p>
 
-<p align="center"><a href="#初めての変形">初めての変形</a> &nbsp; · &nbsp; <a href="#操作方法">操作方法</a> &nbsp; · &nbsp; <a href="#導入方法">導入方法</a> &nbsp; · &nbsp; <a href="#遊び方のヒント">遊び方のヒント</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">不具合の報告</a></p>
+<p align="center"><a href="#初めての変形">初めての変形</a> &nbsp; · &nbsp; <a href="#操作方法">操作方法</a> &nbsp; · &nbsp; <a href="#導入方法">導入方法</a> &nbsp; · &nbsp; <a href="#遊び方のヒント">遊び方のヒント</a> &nbsp; · &nbsp; <a href="./CHANGELOG.md">更新履歴</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">不具合の報告</a></p>
 
 **MC Transformer** は、Minecraft Java 版で機械仕掛けの変形を楽しめる Fabric 用 Mod です。変形ギア（Morph Gear）でモブやブロックをスキャンすると、体を覆うパネルが継ぎ目から開きます。元のパネルが内側に折りたたまれ、別のパネルがせり出して新しい姿を形作ります。
 

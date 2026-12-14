@@ -7,7 +7,7 @@
   <a href="./LICENSE"><img src="./assets/build-ko.svg" width="556" alt="Minecraft · 26.3 · 로더 · Fabric · 버전 · 알파 7.5 · 모든 권리 보유"></a>
 </p>
 
-<p align="center"><a href="#첫-변신">첫 변신</a> &nbsp; · &nbsp; <a href="#조작법">조작법</a> &nbsp; · &nbsp; <a href="#설치-방법">설치 방법</a> &nbsp; · &nbsp; <a href="#플레이-팁">플레이 팁</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">문제 신고</a></p>
+<p align="center"><a href="#첫-변신">첫 변신</a> &nbsp; · &nbsp; <a href="#조작법">조작법</a> &nbsp; · &nbsp; <a href="#설치-방법">설치 방법</a> &nbsp; · &nbsp; <a href="#플레이-팁">플레이 팁</a> &nbsp; · &nbsp; <a href="./CHANGELOG.md">변경 내역</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">문제 신고</a></p>
 
 **MC Transformer**는 마인크래프트 자바 에디션에서 기계식 변신을 구현한 Fabric 모드입니다. 변신 기어(Morph Gear)로 몹이나 블록을 스캔하면 몸을 감싼 패널이 이음새를 따라 열립니다. 기존 패널이 안쪽으로 접히면서 다른 패널이 밖으로 펼쳐져 새로운 모습을 완성합니다.
 

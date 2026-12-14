@@ -7,7 +7,7 @@
   <a href="./LICENSE"><img src="./assets/build-zh.svg" width="556" alt="我的世界 26.3 · Fabric · 预览版 7.5 · 保留所有权利"></a>
 </p>
 
-<p align="center"><a href="#第一次变形">第一次变形</a> &nbsp; · &nbsp; <a href="#按键">按键</a> &nbsp; · &nbsp; <a href="#安装">安装</a> &nbsp; · &nbsp; <a href="#玩法细节">玩法细节</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">问题反馈</a></p>
+<p align="center"><a href="#第一次变形">第一次变形</a> &nbsp; · &nbsp; <a href="#按键">按键</a> &nbsp; · &nbsp; <a href="#安装">安装</a> &nbsp; · &nbsp; <a href="#玩法细节">玩法细节</a> &nbsp; · &nbsp; <a href="./CHANGELOG.md">更新日志</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">问题反馈</a></p>
 
 **MC Transformer** 是一款 Minecraft Java 版机械变形模组。装备变形齿轮，扫描生物或方块，你身上的外壳就会沿接缝打开。原来的板件向内折叠，藏在里面的另一套板件随之翻出，拼成新的形态。
 

@@ -8,11 +8,12 @@
 </p>
 
 <p align="center">
-  <a href="#first-morph"><img src="./assets/guide/cyber-link-first.svg" width="18%" alt="First morph"></a>
-  <a href="#controls"><img src="./assets/guide/cyber-link-controls.svg" width="18%" alt="Controls"></a>
-  <a href="#installation"><img src="./assets/guide/cyber-link-install.svg" width="18%" alt="Installation"></a>
-  <a href="#field-notes"><img src="./assets/guide/cyber-link-field.svg" width="18%" alt="Field notes"></a>
-  <a href="https://github.com/VCplus-512/MC-Transformer/issues"><img src="./assets/guide/cyber-link-issues.svg" width="18%" alt="Issues"></a>
+  <a href="#first-morph"><img src="./assets/guide/cyber-link-first.svg" width="15%" alt="First morph"></a>
+  <a href="#controls"><img src="./assets/guide/cyber-link-controls.svg" width="15%" alt="Controls"></a>
+  <a href="#installation"><img src="./assets/guide/cyber-link-install.svg" width="15%" alt="Installation"></a>
+  <a href="#field-notes"><img src="./assets/guide/cyber-link-field.svg" width="15%" alt="Field notes"></a>
+  <a href="./CHANGELOG.md"><img src="./assets/guide/cyber-link-changelog.svg" width="15%" alt="Changelog"></a>
+  <a href="https://github.com/VCplus-512/MC-Transformer/issues"><img src="./assets/guide/cyber-link-issues.svg" width="15%" alt="Issues"></a>
 </p>
 
 <p align="center">
