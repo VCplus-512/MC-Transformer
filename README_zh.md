@@ -1,10 +1,14 @@
 <p align="center">
-  <img src="./assets/mc-transformer.svg" width="100%" alt="MC Transformer">
+  <img src="./assets/mc-transformer-zh.svg" width="100%" alt="我的世界 机械变形">
 </p>
 
-<p align="center"><a href="./README.md">English</a> &nbsp; · &nbsp; <strong>简体中文</strong> &nbsp; · &nbsp; <a href="./README_cybertronian.md">Cybertronian</a></p>
 <p align="center">
-  <a href="./LICENSE"><img src="./assets/build.svg" width="556" alt="Minecraft 26.3 · Fabric · Alpha 7.5 · All rights reserved"></a>
+  <a href="./README.md"><img src="./assets/lang-en.svg" width="30%" alt="English"></a>
+  <a href="./README_zh.md"><img src="./assets/lang-zh-active.svg" width="30%" alt="简体中文"></a>
+  <a href="./README_cybertronian.md"><img src="./assets/lang-cyber.svg" width="30%" alt="Cybertronian"></a>
+</p>
+<p align="center">
+  <a href="./LICENSE"><img src="./assets/build-zh.svg" width="556" alt="我的世界 26.3 · Fabric · 预览版 7.5 · 保留所有权利"></a>
 </p>
 
 <p align="center"><a href="#第一次变形">第一次变形</a> &nbsp; · &nbsp; <a href="#按键">按键</a> &nbsp; · &nbsp; <a href="#安装">安装</a> &nbsp; · &nbsp; <a href="#玩法细节">玩法细节</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">问题反馈</a></p>

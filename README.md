@@ -2,7 +2,11 @@
   <img src="./assets/mc-transformer.svg" width="100%" alt="MC Transformer">
 </p>
 
-<p align="center"><strong>English</strong> &nbsp; · &nbsp; <a href="./README_zh.md">简体中文</a> &nbsp; · &nbsp; <a href="./README_cybertronian.md">Cybertronian</a></p>
+<p align="center">
+  <a href="./README.md"><img src="./assets/lang-en-active.svg" width="30%" alt="English"></a>
+  <a href="./README_zh.md"><img src="./assets/lang-zh.svg" width="30%" alt="简体中文"></a>
+  <a href="./README_cybertronian.md"><img src="./assets/lang-cyber.svg" width="30%" alt="Cybertronian"></a>
+</p>
 <p align="center">
   <a href="./LICENSE"><img src="./assets/build.svg" width="556" alt="Minecraft 26.3 · Fabric · Alpha 7.5 · All rights reserved"></a>
 </p>

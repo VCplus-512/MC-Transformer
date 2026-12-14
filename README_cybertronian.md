@@ -1,133 +1,77 @@
 <p align="center">
-  <img src="./assets/mc-transformer.svg" width="100%" alt="MC Transformer">
+  <img src="./assets/mc-transformer-cyber.svg" width="100%" alt="MC Transformer">
 </p>
 
-<p align="center"><a href="./README.md">English</a> &nbsp; · &nbsp; <a href="./README_zh.md">简体中文</a> &nbsp; · &nbsp; <strong>Cybertronian</strong></p>
 <p align="center">
-  <a href="./LICENSE"><img src="./assets/build.svg" width="556" alt="Minecraft 26.3 · Fabric · Alpha 7.5 · All rights reserved"></a>
+  <a href="./README.md"><img src="./assets/lang-en.svg" width="30%" alt="English"></a>
+  <a href="./README_zh.md"><img src="./assets/lang-zh.svg" width="30%" alt="简体中文"></a>
+  <a href="./README_cybertronian.md"><img src="./assets/lang-cyber-active.svg" width="30%" alt="Cybertronian"></a>
+</p>
+<p align="center">
+  <a href="./LICENSE"><img src="./assets/build-cyber.svg" width="680" alt="Minecraft 26.3 · Fabric · Alpha 7.5 · All rights reserved"></a>
 </p>
 
-<p align="center"><a href="#transmissions">Transmissions</a> &nbsp; · &nbsp; <a href="#decoder">Decoder</a> &nbsp; · &nbsp; <a href="#secret-message">Secret message</a> &nbsp; · &nbsp; <a href="https://github.com/VCplus-512/MC-Transformer/issues">Issues</a></p>
-
-# Cybertronian
-
-This fan-made edition uses an original alphabet drawn for MC Transformer. Each sign stands for an English letter, a digit or punctuation. Read left to right. Use the [decoder](#decoder) or unfold the English text under each panel.
-
-## Transmissions
-
-<p align="center"><img src="./assets/cyber-signal.svg" width="100%" alt="MC Transformer. Scan a mob or a block. Your shell splits into rigid panels. One set folds in as the next swings out. The new shell closes around you."></p>
-
-<details>
-<summary>Decode transmission 01</summary>
-
-**MC Transformer**
-
-Scan a mob or a block.<br>
-Your shell splits into rigid panels.<br>
-One set folds in as the next swings out.<br>
-The new shell closes around you.
-
-</details>
+<p align="center">
+  <a href="#first-morph"><img src="./assets/cyber-link-first.svg" width="18%" alt="First morph"></a>
+  <a href="#controls"><img src="./assets/cyber-link-controls.svg" width="18%" alt="Controls"></a>
+  <a href="#installation"><img src="./assets/cyber-link-install.svg" width="18%" alt="Installation"></a>
+  <a href="#field-notes"><img src="./assets/cyber-link-field.svg" width="18%" alt="Field notes"></a>
+  <a href="https://github.com/VCplus-512/MC-Transformer/issues"><img src="./assets/cyber-link-issues.svg" width="18%" alt="Issues"></a>
+</p>
 
 <p align="center">
-  <img src="./assets/sheep-to-pig.webp" width="768" alt="In-game footage of a sheep unfolding into panels that reassemble as a pig in a birch forest.">
+  <img src="./assets/cyber-signal.svg" width="100%" alt="MC Transformer">
+</p>
+
+<p align="center">
+  <img src="./assets/sheep-to-pig.webp" width="768" alt="Sheep → Pig">
   <br>
-  <sub>Sheep → Pig &nbsp; · &nbsp; In-game footage with shaders</sub>
+  <img src="./assets/cyber-caption.svg" width="74%" alt="Sheep → Pig">
 </p>
 
-<p align="center"><img src="./assets/cyber-gear.svg" width="100%" alt="Morph Gear. 4 End Crystals in the corners. 4 Netherite Scraps along the edges. 1 Nether Star in the center. Equip the gear in your chest slot."></p>
-
-<details>
-<summary>Decode transmission 02</summary>
-
-**Morph Gear**
-
-4 End Crystals in the corners.<br>
-4 Netherite Scraps along the edges.<br>
-1 Nether Star in the center.<br>
-Equip the gear in your chest slot.
-
-</details>
+<a name="first-morph"></a>
+<p align="center">
+  <img src="./assets/cyber-gear.svg" width="100%" alt="First morph">
+</p>
 
 <p align="center">
-  <img src="./assets/scan.webp" width="544" alt="A blue scan sweeps over a sheep after the player releases V.">
+  <img src="./assets/scan.webp" width="544" alt="Scan">
 </p>
 
-<p align="center"><img src="./assets/cyber-switch.svg" width="100%" alt="Controls. V  Hold to aim. Release to scan. Z  Switch forms when ready. Y  Return to your player form. Try a sheep. Then scan a pig. Open Options / MC Transformer to preview."></p>
+<p align="center">
+  <img src="./assets/cyber-ready.svg" width="100%" alt="Transform">
+</p>
 
-<details>
-<summary>Decode transmission 03</summary>
+<a name="controls"></a>
+<p align="center">
+  <img src="./assets/cyber-switch.svg" width="100%" alt="Controls">
+</p>
 
-**Controls**
+<a name="installation"></a>
+<p align="center">
+  <img src="./assets/cyber-builds.svg" width="100%" alt="Installation">
+</p>
 
-V — Hold to aim. Release to scan.<br>
-Z — Switch forms when ready.<br>
-Y — Return to your player form.<br>
-Try a sheep. Then scan a pig.<br>
-Open Options / MC Transformer to preview.
+<p align="center">
+  <a href="https://fabricmc.net/use/installer/"><img src="./assets/cyber-link-fabric.svg" width="24%" alt="Fabric Loader"></a>
+  <a href="https://modrinth.com/mod/fabric-api"><img src="./assets/cyber-link-api.svg" width="24%" alt="Fabric API"></a>
+</p>
 
-</details>
+<a name="field-notes"></a>
+<p align="center">
+  <img src="./assets/cyber-field.svg" width="100%" alt="Field notes">
+</p>
 
-<p align="center"><img src="./assets/cyber-builds.svg" width="100%" alt="Installation. MC Transformer 1.0.0-alpha.7.5 Minecraft 26.3 / Java 25 Fabric Loader 0.20.1 Fabric API 0.169.0 for 26.3 Put both JARs in the mods folder. Match versions on client and server. This repository contains no mod JAR."></p>
+<p align="center">
+  <img src="./assets/cyber-support.svg" width="100%" alt="Troubleshooting">
+</p>
 
-<details>
-<summary>Decode transmission 04</summary>
+<a name="report"></a>
+<p align="center">
+  <a href="https://github.com/VCplus-512/MC-Transformer/issues/new"><img src="./assets/cyber-issues.svg" width="100%" alt="Report a problem"></a>
+</p>
 
-**Installation**
-
-MC Transformer 1.0.0-alpha.7.5<br>
-Minecraft 26.3 / Java 25<br>
-Fabric Loader 0.20.1<br>
-Fabric API 0.169.0 for 26.3<br>
-Put both JARs in the mods folder.<br>
-Match versions on client and server.<br>
-This repository contains no mod JAR.
-
-</details>
-
-[Fabric Loader](https://fabricmc.net/use/installer/) · [Fabric API](https://modrinth.com/mod/fabric-api) · [Full installation notes](./README.md#installation)
-
-<p align="center"><img src="./assets/cyber-field.svg" width="100%" alt="Field notes. As a spider you can climb walls. As a dolphin you swim faster. An iron golem may defend a villager. A mob can remember who provoked it. A paired chest scans as one structure. Move into a clearing for more room. Report both forms and game versions."></p>
-
-<details>
-<summary>Decode transmission 05</summary>
-
-**Field notes**
-
-As a spider you can climb walls.<br>
-As a dolphin you swim faster.<br>
-An iron golem may defend a villager.<br>
-A mob can remember who provoked it.<br>
-A paired chest scans as one structure.<br>
-Move into a clearing for more room.<br>
-Report both forms and game versions.
-
-</details>
-
-[Report a problem](https://github.com/VCplus-512/MC-Transformer/issues/new) · [Troubleshooting](./README.md#field-notes)
-
-## Decoder
-
-<p align="center"><img src="./assets/cyber-key.svg" width="100%" alt="Alphabet key in three rows. A to M, N to Z, then 0 to 9, period, hyphen and slash."></p>
-
-The small inscription under the MC Transformer logo reads **SCAN · TRANSFORM · REVERT**. The same signs appear throughout this guide.
-
-## Secret message
-
-<p align="center"><img src="./assets/cyber-secret.svg" width="100%" alt="Hidden message. A two-line puzzle. Expand below for the solution."></p>
-
-<details>
-<summary>Reveal the hidden message</summary>
-
-**Hidden message**
-
-You look like a sheep.<br>
-The wolves think so too.
-
-</details>
-
----
-
-© 2026 VCplus-512. All rights reserved. See [LICENSE](./LICENSE).
-
-MC Transformer is an unofficial Minecraft mod. It is not approved by or associated with Mojang or Microsoft.
+<a name="license"></a>
+<p align="center">
+  <a href="./LICENSE"><img src="./assets/cyber-license.svg" width="100%" alt="License"></a>
+</p>
